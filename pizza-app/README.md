@@ -1,4 +1,4 @@
-# Corner Slice – MERN Pizza Delivery App
+# Corner Slice – MERN Pizza Delivery App 
 
 A full-stack pizza ordering and inventory management application built with React.js, Node.js, Express.js, and MongoDB. Features include custom pizza building, Stripe test-mode payments, real-time order tracking, admin inventory management, and automated low-stock email notifications.
 
